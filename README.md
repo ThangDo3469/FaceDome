@@ -1,6 +1,6 @@
-# face
+# FaceDome
 
-A new Flutter project.
+Ứng dụng Flutter chấm công khuôn mặt (CompreFace + GPS geofence).
 
 ## Getting Started
 
